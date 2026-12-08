@@ -1,0 +1,121 @@
+{
+  "app": "my-gym-journal",
+  "version": 1,
+  "workouts": [
+    {
+      "id": "notes-2026-11-27",
+      "date": "2026-11-27",
+      "day": 4,
+      "type": "strength",
+      "exercises": [
+        {
+          "name": "Machine Chest Press",
+          "weight": 8,
+          "reps": 12,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Lat Pull Down Machine",
+          "weight": 15,
+          "reps": 12,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Dumbbell Bicep Curls",
+          "weight": 5,
+          "reps": 12,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Dumbbell Shoulder Press",
+          "weight": 5,
+          "reps": 12,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Cable Extensions",
+          "weight": 5,
+          "reps": 12,
+          "sets": 3,
+          "notes": ""
+        }
+      ],
+      "createdAt": 1,
+      "updatedAt": 1
+    },
+    {
+      "id": "notes-2026-11-28",
+      "date": "2026-11-28",
+      "day": 5,
+      "type": "strength",
+      "exercises": [
+        {
+          "name": "Body Weight Box Squats",
+          "weight": null,
+          "reps": 12,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Leg Extension",
+          "weight": 5,
+          "reps": 12,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Glute Bridge",
+          "weight": null,
+          "reps": 15,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Standing Calf Raises",
+          "weight": null,
+          "reps": 15,
+          "sets": 3,
+          "notes": ""
+        },
+        {
+          "name": "Leg Raises",
+          "weight": null,
+          "reps": 12,
+          "sets": 3,
+          "notes": "Last set was hard"
+        },
+        {
+          "name": "Half Crunches",
+          "weight": null,
+          "reps": 12,
+          "sets": 3,
+          "notes": "Last set was hard"
+        }
+      ],
+      "createdAt": 2,
+      "updatedAt": 2
+    },
+    {
+      "id": "notes-2026-11-29",
+      "date": "2026-11-29",
+      "day": 6,
+      "type": "rest",
+      "exercises": [],
+      "createdAt": 3,
+      "updatedAt": 3
+    },
+    {
+      "id": "notes-2026-11-30",
+      "date": "2026-11-30",
+      "day": 7,
+      "type": "cardio",
+      "exercises": [],
+      "createdAt": 4,
+      "updatedAt": 4
+    }
+  ]
+}
